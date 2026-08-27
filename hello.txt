@@ -7,6 +7,3 @@ sososo
 branch
 
 stay
-
-newline
-no newline
